@@ -17,7 +17,7 @@ My first day focuses on understanding the foundations of Docker before moving in
 - Containerization versus virtualization.
 - Docker image registries.
 
-[Read my Docker Fundamentals research]({{ '/day01_docker_challenge/docker_fundamentals_blog/docker_fundamentals/' | relative_url }})
+[Read my Docker Fundamentals research]({{ '/day01_docker_challenge/docker_fundamentals_blog/docker_fundamentals.html' | relative_url }})
 
 ## About This Project
 
