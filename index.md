@@ -1,5 +1,8 @@
 
-# Welcome to My Docker Learning Journey!
+---
+layout: home
+title: Welcome to My Docker Learning Journey!
+---
 
 Welcome! This website documents my seven-day journey exploring Docker, containerization and modern application deployment.
 
