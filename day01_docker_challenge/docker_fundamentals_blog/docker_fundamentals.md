@@ -11,7 +11,7 @@ I've been getting deeper into cloud computing and IT infrastructure, and one nam
 
 Before I touch any installation or commands, Day 1 is all about the *why* and the *how*. So I started with five questions I wanted answered, and I'll explain each one the way I'd explain it to a friend.
 
----
+
 
 ## 1. What is Docker?
 
@@ -21,7 +21,7 @@ Picture this: you build an app that needs a specific version of Python, Django a
 
 Docker fixes this by giving your app the same environment no matter where it runs. In short, you package it once, share it, and run it anywhere without rebuilding the whole setup by hand each time.
 
----
+
 
 ## 2. What problem does Docker solve?
 
@@ -39,7 +39,7 @@ Docker tackles all of this by running each app in its own isolated container, wi
 
 The result: development, testing and deployment all become much easier to manage.
 
----
+
 
 ## 3. What's the difference between a Docker image and a container?
 
@@ -65,7 +65,7 @@ A few things worth remembering:
 
 For instance, one Ubuntu image can be used to spin up several separate Ubuntu containers.
 
----
+
 
 ## 4. Why is it called containerization and not virtualization?
 
@@ -86,7 +86,7 @@ One thing to note: Docker can still rely on virtualization behind the scenes. Fo
 
 So "containerization" describes *how* apps are isolated and run. It doesn't mean virtualization is never involved.
 
----
+
 
 ## 5. Where are Docker images stored before they reach my computer?
 
@@ -103,7 +103,7 @@ Three terms I picked up along the way:
 - **Repository:** a collection of related images.
 - **Tag:** a label that identifies a specific version or variant of an image.
 
----
+
 
 ## What I learned from Day 1
 
@@ -113,7 +113,7 @@ Understanding how images, containers and registries fit together is especially i
 
 With this foundation in place, I'm ready to get hands-on.
 
----
+
 
 ## References and Further Reading
 
