@@ -1,9 +1,8 @@
 ---
 layout: page
-title: Day 1 Understanding Docker – My Journey into Containerization
+title: Day 1 Understanding Docker
 permalink: /day01_docker_challenge/docker_fundamentals_blog/docker-fundamentals/
 ---
-
 
 
 ## Introduction
