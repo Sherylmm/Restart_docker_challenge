@@ -1,7 +1,3 @@
 
-title: Docker Learning Journey
-description: My hands-on journey learning Docker, Linux and containerization.
-theme: minima
-
-url: "https://Sherylmm.github.io"
-baseurl: "/Restart_docker_challenge"
+theme: jekyll-theme-midnight
+title: Restart Docker Challenge
