@@ -1,3 +1,9 @@
 
 theme: jekyll-theme-midnight
 title: Restart Docker Challenge
+
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: "page"
