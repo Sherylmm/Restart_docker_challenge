@@ -140,8 +140,12 @@ docker run hello-world
 *This shows Docker 's version installed, and my username and hostname in the prompt.*
 
 ## What I'd tell a friend
+Learning takes time, and I got things wrong along the way. I started with `sudo snap install docker` because it looked quick, then found out the assignment wanted Docker's official method. Later `newgrp` wasn't found on my machine and I had to stop and work out what it was even for.
 
-[Write 3 or 4 sentences in your own words about what went wrong, what you learned, and what you'd do differently.]
+Looking back, those mistakes taught me more than the steps that worked first time. Removing the snap version showed me that how you install something matters, and the `newgrp` error showed me that group changes only take effect in a new session. Each time I went back, read what went wrong and fixed it, I understood Docker a little better.
+
+If you're starting out, don't worry about getting it right first time. Read the error, work out why it happened, and fix it. That's how it starts to make sense.
+
 
 ## Source
 
