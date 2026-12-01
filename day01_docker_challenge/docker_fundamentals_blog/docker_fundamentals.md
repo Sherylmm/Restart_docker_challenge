@@ -1,4 +1,10 @@
-# Day 1: Understanding Docker – My Journey into Containerization
+---
+layout: page
+title: Day 1 Understanding Docker – My Journey into Containerization
+permalink: /day01_docker_challenge/docker_fundamentals_blog/docker-fundamentals/
+---
+
+
 
 ## Introduction
 

@@ -2,3 +2,6 @@
 title: 7 Days of Docker Challenge
 description: My hands-on journey learning Docker, Linux and containerization.
 theme: minima
+
+url: "https://Sherylmm.github.io"
+baseurl: "/Restart_docker_challenge"
