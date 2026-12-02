@@ -123,7 +123,7 @@ With this foundation in place, I'm ready to get hands-on.
 4. [Docker Hub](https://hub.docker.com/)
 5. [Docker Docs – Docker Architecture](https://docs.docker.com/get-started/docker-overview/)
 
-[Next: Day 2 →]({{ site.baseurl }}/day02_docker_challenge/building_docker_image/docker-custom-image.md)
+
 
 ---
 
