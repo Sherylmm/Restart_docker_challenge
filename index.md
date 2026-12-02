@@ -19,6 +19,12 @@ My first day focuses on understanding the foundations of Docker before moving in
 
 [Read my Docker Fundamentals research]({{ '/day01_docker_challenge/docker_fundamentals_blog/docker-fundamentals/' | relative_url }})
 
+## Day 2 – Building My First Docker Image
+
+I built my own Docker image from a simple HTML page and served it with Apache.
+
+[Read my Day 2 notes]({{ site.baseurl }}/day02_docker_challenge/building_docker_image/docker-custom-image/)
+
 ## About This Project
 
 This is a practical learning project documenting my progress through research, experimentation and technical documentation.
