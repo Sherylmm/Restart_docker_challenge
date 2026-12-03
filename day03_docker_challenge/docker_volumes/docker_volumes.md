@@ -104,7 +104,7 @@ Apache uses this directory to locate and serve website files. By connecting my p
 
 The first docker volume ls was empty because a bind mount doesn't create a Docker-managed volume.So I created my own volume called demo-volume to see how a real one shows up in the list, then removed it.
 
-![Docker environment after cleaning up]({{ site.baseurl }}/assets/images/cleanup.png)
+![Docker environment after cleaning up]({{ site.baseurl }}/assets/images/actual_cleanup.png)
 
 After removing the volumes I used the ls command and realized that both the index html  and docker file still remained solid. 
 
