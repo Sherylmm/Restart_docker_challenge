@@ -90,3 +90,5 @@ Before cleanup I decided to test if the image would change if i edited my file b
 One of my biggest takeaways was understanding that changes to local application files do not automatically update an already-built image. Images must be rebuilt to include those changes, and a new container must be created to use the updated image.
 
 This challenge helped me understand how Docker can package an application into a portable and reusable environment, making it easier to run consistently across different systems.
+
+[Next: Day 3 →]({{ '/day03/' | relative_url }})

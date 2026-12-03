@@ -7,7 +7,7 @@ Welcome! This website documents my seven-day journey exploring Docker, container
 
 Through research and hands-on exercises, I am building my understanding of Docker and its role in cloud computing, IT infrastructure and DevOps.
 
-> **Latest:** Day 2, where I built my own Docker image and served it with Apache. [Read it →]({{ '/day02_docker_challenge/building_docker_image/docker_custom_image.html' | relative_url }})
+> **Latest:** Day 3, I used Docker volumes in order to make editing my site easier without having to rebuild. [Read it →]({{ '/day03/' | relative_url }})
 
 ## The challenge at a glance
 
@@ -15,7 +15,8 @@ Through research and hands-on exercises, I am building my understanding of Docke
 | --- | --- | --- | --- |
 | 1 | Docker fundamentals: images, containers, registries, and installing Docker on Ubuntu | [Day 1 research]({{ '/day01_docker_challenge/docker_fundamentals_blog/docker-fundamentals/' | relative_url }}) · [Install guide]({{ '/day01_docker_challenge/docker_fundamentals_blog/install_docker_ubuntu.html' | relative_url }}) | Done |
 | 2 | Building my first image and running it as a container | [Day 2 notes]({{ '/day02_docker_challenge/building_docker_image/docker_custom_image.html' | relative_url }}) | Done |
-| 3 to 7 | Still to come | | Coming soon |
+| 3 | Docker volumes: editing my site live without rebuilding | [Day 3 notes]({{ '/day03/' | relative_url }}) | Done |
+| 4 to 7 | Still to come | | Coming soon |
 
 ## About this project
 
