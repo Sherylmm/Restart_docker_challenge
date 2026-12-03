@@ -162,3 +162,4 @@ This showed me how Docker Compose simplifies the management of applications with
 ---
 
 [← Back to home]({{ '/' | relative_url }}) · [← Day 3: Docker Volumes]({{ '/day03/' | relative_url }})
+[Next: Day 5 →]({{ '/day05/' | relative_url }})

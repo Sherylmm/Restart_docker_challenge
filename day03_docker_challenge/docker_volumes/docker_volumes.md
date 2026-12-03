@@ -124,4 +124,6 @@ The most challenging part was understanding how the host directory connects to t
 
 ---
 
-[← Back to home]({{ '/' | relative_url }}) · [← Day 2: Building My First Docker Image]({{ '/day02_docker_challenge/building_docker_image/docker_custom_image.html' | relative_url }})
+
+
+[Next: Day 4 →]({{ '/day04/' | relative_url }})
