@@ -6,3 +6,4 @@ header_pages:
   - day01_docker_challenge/docker_fundamentals_blog/install_docker_ubuntu.md
   - day02_docker_challenge/building_docker_image/docker_custom_image.md
   - day03_docker_challenge/docker_volumes/docker_volumes.md
+  - day04_docker_challenge/docker_compose/docker_compose.md
