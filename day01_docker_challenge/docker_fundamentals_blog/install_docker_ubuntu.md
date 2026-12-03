@@ -12,7 +12,7 @@ This page is my record of how I installed Docker Engine on my Ubuntu machine, an
 
 ## First mistake: I used snap
 
-My first move was `sudo snap install docker`. It seemed quick, but the assignment asks for the official Docker method, and snap packages run in a sandbox that can behave differently from the normal install. [Add in your own words what happened or why you decided to switch.] So I removed it and started again the official way.
+My first move was `sudo snap install docker`. It seemed quick, but the assignment asks for the official Docker method, and snap packages run in a sandbox that can behave differently from the normal install. So I removed it and started again the official way.
 
 ```bash
 sudo snap remove --purge docker
@@ -27,7 +27,7 @@ cat /etc/os-release
 docker --version
 ```
 
-**Why I ran it:** the first command tells me which Ubuntu version I'm on, because Docker only supports certain releases. The second checks whether Docker is already installed. [Add what output you got.]
+**Why I ran it:** the first command tells me which Ubuntu version I'm on, because Docker only supports certain releases. The second checks whether Docker is already installed.
 
 ## Step 2: Remove packages that can conflict
 
@@ -35,7 +35,7 @@ docker --version
 sudo apt remove $(dpkg --get-selections docker.io docker-compose docker-compose-v2 docker-doc docker-buildx podman-docker containerd runc | cut -f1)
 ```
 
-**Why I ran it:** Ubuntu ships its own unofficial Docker packages, and they can clash with Docker's official ones. This command removes any of them that are installed. It's fine if apt says none were found. [Add what yours said.]
+**Why I ran it:** Ubuntu ships its own unofficial Docker packages, and they can clash with Docker's official ones. This command removes any of them that are installed. It's fine if apt says none were found.
 
 ## Step 3: Set up Docker's apt repository
 
@@ -100,7 +100,7 @@ sudo apt install docker-ce docker-ce-cli containerd.io docker-buildx-plugin dock
 sudo systemctl status docker
 ```
 
-**Why I ran it:** Docker runs as a background service (the daemon), so I wanted to confirm it says `active (running)`. [Add what yours showed.]
+**Why I ran it:** Docker runs as a background service (the daemon), so I wanted to confirm it says `active (running)`. 
 
 ```bash
 sudo docker run hello-world
@@ -120,7 +120,7 @@ sudo usermod -aG docker $USER
 newgrp docker
 ```
 
-**What happened:** I got `Command 'newgrp' not found`. [Add what you did next, for example logging out and back in.] Group changes only apply to new login sessions, so logging out and back in does the same job.
+**What happened:** I got `Command 'newgrp' not found`.  Group changes only apply to new login sessions, so logging out and back in does the same job.
 
 ```bash
 groups
