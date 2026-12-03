@@ -100,7 +100,8 @@ Here is what each part does, in my own words:
 
 ![docker compose up running]({{ site.baseurl }}/assets/images/compose_up.png)
 
-**What Docker actually did:**Docker Compose read my docker-compose.yml file and used it to identify the two services required by my application. It checked whether the required images were available locally and downloaded any missing images. It then created the containers and automatically established a network that allowed the services to communicate. Both services were started using a single command.
+**What Docker actually did:**
+Docker Compose read my docker-compose.yml file and used it to identify the two services required by my application. It checked whether the required images were available locally and downloaded any missing images. It then created the containers and automatically established a network that allowed the services to communicate. Both services were started using a single command.
 
 ## Checking that it works
 
