@@ -7,7 +7,7 @@ Welcome! This website documents my seven-day journey exploring Docker, container
 
 Through research and hands-on exercises, I am building my understanding of Docker and its role in cloud computing, IT infrastructure and DevOps.
 
-> **Latest:** Day 3, where I connected my project folder to a running container and edited my site live without rebuilding. [Read it →]({{ '/day03/' | relative_url }})
+> **Latest:** Day 4, where I ran a website and a database together with one Docker Compose command. [Read it →]({{ '/day04/' | relative_url }})
 
 ## The challenge at a glance
 
@@ -16,7 +16,8 @@ Through research and hands-on exercises, I am building my understanding of Docke
 | 1 | Docker fundamentals: images, containers, registries, and installing Docker on Ubuntu | [Day 1 research]({{ '/day01_docker_challenge/docker_fundamentals_blog/docker-fundamentals/' | relative_url }}) · [Install guide]({{ '/day01_docker_challenge/docker_fundamentals_blog/install_docker_ubuntu.html' | relative_url }}) | Done |
 | 2 | Building my first image and running it as a container | [Day 2 notes]({{ '/day02_docker_challenge/building_docker_image/docker_custom_image.html' | relative_url }}) | Done |
 | 3 | Docker volumes: editing my site live without rebuilding the image | [Day 3 notes]({{ '/day03/' | relative_url }}) | Done |
-| 4 to 7 | Still to come | | Coming soon |
+| 4 | Docker Compose: a website and a database started with one command | [Day 4 notes]({{ '/day04/' | relative_url }}) | Done |
+| 5 to 7 | Still to come | | Coming soon |
 
 ## About this project
 
