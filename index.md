@@ -1,42 +1,30 @@
-
-## Welcome to my Docker learning journey
+---
+layout: home
+title: Welcome to my Docker learning journey
+---
 
 Welcome! This website documents my seven-day journey exploring Docker, containerization and modern application deployment.
 
 Through research and hands-on exercises, I am building my understanding of Docker and its role in cloud computing, IT infrastructure and DevOps.
 
-## Day 1 – Docker Fundamentals
+> **Latest:** Day 2, where I built my own Docker image and served it with Apache. [Read it →]({{ '/day02_docker_challenge/building_docker_image/docker_custom_image.html' | relative_url }})
 
-My first day focuses on understanding the foundations of Docker before moving into practical implementation.
+## The challenge at a glance
 
-**Research topics:**
+| Day | What I covered | Read | Status |
+| --- | --- | --- | --- |
+| 1 | Docker fundamentals: images, containers, registries, and installing Docker on Ubuntu | [Day 1 research]({{ '/day01_docker_challenge/docker_fundamentals_blog/docker-fundamentals/' | relative_url }}) · [Install guide]({{ '/day01_docker_challenge/docker_fundamentals_blog/install_docker_ubuntu.html' | relative_url }}) | Done |
+| 2 | Building my first image and running it as a container | [Day 2 notes]({{ '/day02_docker_challenge/building_docker_image/docker_custom_image.html' | relative_url }}) | Done |
+| 3 to 7 | Still to come | | Coming soon |
 
-- What is Docker?
-- What problems does Docker solve?
-- Images versus containers.
-- Containerization versus virtualization.
-- Docker image registries.
+## About this project
 
-[Read my Docker Fundamentals research]({{ '/day01_docker_challenge/docker_fundamentals_blog/docker-fundamentals/' | relative_url }})
+This is a practical learning project documenting my progress through research, experimentation and technical documentation. Every day I add my notes, the commands I ran, and screenshots from my own terminal.
 
-## Day 2 – Building My First Docker Image
-
-I built my own Docker image from a simple HTML page and served it with Apache.
-
-[Read my Day 2 notes]({{ site.baseurl }}/day02_docker_challenge/building_docker_image/docker-custom-image/)
-
-## About This Project
-
-This is a practical learning project documenting my progress through research, experimentation and technical documentation.
-
-All practical exercises and screenshots will be added as the challenge progresses.
-
-## Learning Resources
+## Learning resources
 
 - [Official Docker Documentation](https://docs.docker.com/)
 - [Docker Get Started](https://docs.docker.com/get-started/)
 - [Docker Hub](https://hub.docker.com/)
-
----
 
 *Learning Docker one day at a time.*

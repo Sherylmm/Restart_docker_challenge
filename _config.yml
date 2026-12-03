@@ -1,3 +1,7 @@
 
 theme: minima
 title: Restart Docker Challenge
+header_pages:
+  - day01_docker_challenge/docker_fundamentals_blog/docker_fundamentals.md
+  - day01_docker_challenge/docker_fundamentals_blog/install_docker_ubuntu.md
+  - day02_docker_challenge/building_docker_image/docker_custom_image.md
