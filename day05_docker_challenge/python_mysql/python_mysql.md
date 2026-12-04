@@ -435,3 +435,4 @@ This challenge helped me understand that containerization is not just about runn
 ---
 
 [← Back to home]({{ '/' | relative_url }}) · [← Day 4: Docker Compose]({{ '/day04/' | relative_url }})
+[Next: Day 6 →]({{ '/day06/' | relative_url }})

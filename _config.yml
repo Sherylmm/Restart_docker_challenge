@@ -8,3 +8,4 @@ header_pages:
   - day03_docker_challenge/docker_volumes/docker_volumes.md
   - day04_docker_challenge/docker_compose/docker_compose.md
   - day05_docker_challenge/python_mysql/python_mysql.md
+  - day06_docker_challenge/docker_networking/docker_networking.md

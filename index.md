@@ -7,7 +7,7 @@ Welcome! This website documents my seven-day journey exploring Docker, container
 
 Through research and hands-on exercises, I am building my understanding of Docker and its role in cloud computing, IT infrastructure and DevOps.
 
-> **Latest:** Day 5, where I built a Python app, containerized it and connected it to MySQL with Docker Compose. [Read it →]({{ '/day05/' | relative_url }})
+> **Latest:** Day 6, where I explored how Docker containers find and talk to each other on networks. [Read it →]({{ '/day06/' | relative_url }})
 
 ## The challenge at a glance
 
@@ -18,7 +18,8 @@ Through research and hands-on exercises, I am building my understanding of Docke
 | 3 | Docker volumes: editing my site live without rebuilding the image | [Day 3 notes]({{ '/day03/' | relative_url }}) | Done |
 | 4 | Docker Compose: a website and a database started with one command | [Day 4 notes]({{ '/day04/' | relative_url }}) | Done |
 | 5 | A Python Flask app in my own image, connected to MySQL with a named volume | [Day 5 notes]({{ '/day05/' | relative_url }}) | Done |
-| 6 to 7 | Still to come | | Coming soon |
+| 6 | Docker networking: default and custom networks, DNS, and isolation | [Day 6 notes]({{ '/day06/' | relative_url }}) | Done |
+| 7 | Still to come | | Coming soon |
 
 ## About this project
 
