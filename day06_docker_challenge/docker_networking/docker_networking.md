@@ -20,7 +20,7 @@ For example, in a web application, a Python application container may need to co
 
 ### The default networks
 
-![docker network ls]({{ site.baseurl }}/assets/images/day6_network_ls.png)
+![docker network ls]({{ site.baseurl }}/assets/images/network_ls.png)
 
 Docker provides three default networks:
 
