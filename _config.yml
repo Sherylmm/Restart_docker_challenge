@@ -9,3 +9,4 @@ header_pages:
   - day04_docker_challenge/docker_compose/docker_compose.md
   - day05_docker_challenge/python_mysql/python_mysql.md
   - day06_docker_challenge/docker_networking/docker_networking.md
+  - day07_docker_challenge/docker_hub/docker_hub.md

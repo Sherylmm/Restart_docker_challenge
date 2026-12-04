@@ -415,3 +415,5 @@ Overall, this challenge helped me understand that Docker is not just about packa
 ---
 
 [← Back to home]({{ '/' | relative_url }}) · [← Day 5: Python, Docker and MySQL]({{ '/day05/' | relative_url }})
+
+[Next: Day 7 →]({{ '/day07/' | relative_url }})
